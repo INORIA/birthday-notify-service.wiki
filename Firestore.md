@@ -1,6 +1,9 @@
 # Collections
+
 - characters
-- character_follows collection
+- character_follows
 - users
-- user_follows collection
+- user_follows
 - works
+
+*_follows collections are updated from cloud functions
